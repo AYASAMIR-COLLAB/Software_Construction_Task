@@ -17,6 +17,14 @@ public class UserManager {
 
     private List<UserAccount> User_List = new ArrayList<>();
 
+    public static void main(String[] args) {
+        UserManager manager = new UserManager();
+        UserAccount user = new UserAccount("testUser", "ADMIN", "u1", 6000.0, 500, "test@test.com");
+
+        System.out.println("Running code...");
+        manager.process_UserData(user, "config.txt");
+        System.out.println("Code finished running.");
+    }
 
     public void process_UserData(UserAccount account, String config_Path) {
 
